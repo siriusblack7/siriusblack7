@@ -1,6 +1,6 @@
 # Mikael Japaridze
 
-Security researcher. I look for vulnerabilities in open-source software and report them privately to the maintainers.
+Security researcher. Recognized by NASA.
 
 ## Published advisories
 
